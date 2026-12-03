@@ -76,3 +76,8 @@ Sandhu's words (Hinglish): attach this gallery so the Lens Preview Suggestion Cl
 To: Muse (Metamuse), Claude Code, Antigravity, Grokbot
 Sandhu's words (English): I talk to Claude by voice in the Claude app; I want Claude to make lenses for me through the Mac chats. Send the lens previews gallery to the Claude app chat 'Lens Preview Suggestion', and send every new lens preview there from now on.
 (English meaning: voice route = Claude phone app > Code tab > a session with Remote Control ON; Mac must stay awake. Gallery published as a private Artifact 'Lens Previews Gallery' in Sandhu's Artifacts (hub could not find a Code session named 'Lens Preview Suggestion'). New previews: update that artifact + lenses/Lens Preview Suggestion/ daily.)
+
+## BROADCAST 2026-12-03 12:18 from Sandhu
+To: Muse (Metamuse), Claude Code, Antigravity, Grokbot
+Sandhu's words (English): set up my daily lens preview workflow: preview PNG per lens in lenses/previews named <Name>-<code>.png; one status file lenses/previews/LENS_STATUS.md; rebuild lens_previews_gallery.html after each lens; send previews + gallery to the Claude-app chat 'Lens Preview Suggestion'; every day 6:30 AM Pacific build the new lens; never publish without my yes for that lens; follow all my rules.
+(English meaning: DONE by hub chat: rules in lenses/PREVIEW_WORKFLOW.md; lenses/previews/LENS_STATUS.md (75 lenses); lenses/previews/build_gallery.py; private Artifact 'Lens Previews Gallery'; scheduled task daily-lens-preview-workflow 06:30 PT (preview-only, never publishes). All builders: after every lens add a PNG + a LENS_STATUS.md row and run build_gallery.py.)
