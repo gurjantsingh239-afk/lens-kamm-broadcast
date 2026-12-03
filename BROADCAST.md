@@ -66,3 +66,8 @@ Sandhu's words (Punjabi): do the permission and Muse settings yourself; make me 
 To: Muse (Metamuse), Claude Code, Antigravity, Grokbot
 Sandhu's words (English): find every lens preview made so far (Easy Lens + Lens Studio); show name + status (built / published / waiting for my yes-no) + preview; read-only. From now on, EVERY DAY send me the NEW lens preview images the same way.
 (Done by hub chat: gallery of 75 lenses sent to Sandhu (28 published/in review, 31 built-waiting yes/no, 14 status unclear, 2 dropped). STANDING: every builder (Claude Code, Antigravity, Grokbot, Muse) must save each new lens preview to lenses/previews/<Name>_<code>_preview.* and _icon.png and log one line in LENS_REGISTRY.md with status; Claude Code main chat: send Sandhu the day's new previews daily in one gallery.)
+
+## BROADCAST 2026-12-03 12:12 from Sandhu
+To: Muse (Metamuse), Claude Code, Antigravity, Grokbot, and the 'Lens Preview Suggestion' Claude app/chat
+Sandhu's words (Hinglish): attach this gallery so the Lens Preview Suggestion Claude app can see everything.
+(English meaning: gallery of all 75 lens previews with name + status saved at lenses/Lens Preview Suggestion/ALL_LENS_PREVIEWS_gallery.html (open in browser; images embedded). Lens Preview Suggestion chat: read it plus lenses/LENS_REGISTRY.md; 14 lenses have unclear status (yellow) - list in the gallery.)
