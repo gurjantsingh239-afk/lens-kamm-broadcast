@@ -71,3 +71,8 @@ Sandhu's words (English): find every lens preview made so far (Easy Lens + Lens 
 To: Muse (Metamuse), Claude Code, Antigravity, Grokbot, and the 'Lens Preview Suggestion' Claude app/chat
 Sandhu's words (Hinglish): attach this gallery so the Lens Preview Suggestion Claude app can see everything.
 (English meaning: gallery of all 75 lens previews with name + status saved at lenses/Lens Preview Suggestion/ALL_LENS_PREVIEWS_gallery.html (open in browser; images embedded). Lens Preview Suggestion chat: read it plus lenses/LENS_REGISTRY.md; 14 lenses have unclear status (yellow) - list in the gallery.)
+
+## BROADCAST 2026-12-03 12:16 from Sandhu
+To: Muse (Metamuse), Claude Code, Antigravity, Grokbot
+Sandhu's words (English): I talk to Claude by voice in the Claude app; I want Claude to make lenses for me through the Mac chats. Send the lens previews gallery to the Claude app chat 'Lens Preview Suggestion', and send every new lens preview there from now on.
+(English meaning: voice route = Claude phone app > Code tab > a session with Remote Control ON; Mac must stay awake. Gallery published as a private Artifact 'Lens Previews Gallery' in Sandhu's Artifacts (hub could not find a Code session named 'Lens Preview Suggestion'). New previews: update that artifact + lenses/Lens Preview Suggestion/ daily.)
