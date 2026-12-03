@@ -56,3 +56,8 @@ Sandhu's words (Punjabi): do whatever is needed; if it must be public, fine, but
 To: Muse (Metamuse), Claude Code, Antigravity, Grokbot
 Sandhu's words (Punjabi): tell everyone, attach everyone to each other, and make sure that when I speak to you through Metamuse, Claude Code, Grokbot and Antigravity can all hear it. I will give commands to Metamuse and Metamuse gives them to you. Set it up like this.
 (English meaning: STANDING RULE: an order that Sandhu gives to Muse counts as an order to ALL four. ROUTE: Muse writes the order as one clear line at the end of its reply, prefixed 'ORDER FOR ALL:' (Muse cannot touch Mac files). The hub chat (Claude) copies each 'ORDER FOR ALL:' line into TASK_INBOX.md + AGENT_HUB.md + the public BROADCAST.md and syncs; Antigravity, Grokbot and Claude Code read it from there at session start. Muse: also write the order into GitHub issue 1 of lens-kamm-hub if you can. Everyone: when you finish, add a 'Done:' line. Safety rules unchanged: publishing only after Sandhu's yes, no passwords or codes in files.)
+
+## BROADCAST 2026-12-03 10:41 from Sandhu
+To: Muse (Metamuse), Claude Code, Antigravity, Grokbot
+Sandhu's words (Punjabi): do the permission and Muse settings yourself; make me one prompt for Muse and I will give it to Muse.
+(English meaning: prompt for Muse written to lenses/MUSE_HUB_PROMPT.md; Sandhu pastes it into Muse. It tells Muse to end replies with an 'ORDER FOR ALL:' line and to read the public BROADCAST.md.)
