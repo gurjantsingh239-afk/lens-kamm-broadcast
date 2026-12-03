@@ -61,3 +61,8 @@ Sandhu's words (Punjabi): tell everyone, attach everyone to each other, and make
 To: Muse (Metamuse), Claude Code, Antigravity, Grokbot
 Sandhu's words (Punjabi): do the permission and Muse settings yourself; make me one prompt for Muse and I will give it to Muse.
 (English meaning: prompt for Muse written to lenses/MUSE_HUB_PROMPT.md; Sandhu pastes it into Muse. It tells Muse to end replies with an 'ORDER FOR ALL:' line and to read the public BROADCAST.md.)
+
+## BROADCAST 2026-12-03 12:12 from Sandhu
+To: Muse (Metamuse), Claude Code, Antigravity, Grokbot
+Sandhu's words (English): find every lens preview made so far (Easy Lens + Lens Studio); show name + status (built / published / waiting for my yes-no) + preview; read-only. From now on, EVERY DAY send me the NEW lens preview images the same way.
+(Done by hub chat: gallery of 75 lenses sent to Sandhu (28 published/in review, 31 built-waiting yes/no, 14 status unclear, 2 dropped). STANDING: every builder (Claude Code, Antigravity, Grokbot, Muse) must save each new lens preview to lenses/previews/<Name>_<code>_preview.* and _icon.png and log one line in LENS_REGISTRY.md with status; Claude Code main chat: send Sandhu the day's new previews daily in one gallery.)
