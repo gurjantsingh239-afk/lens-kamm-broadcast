@@ -46,3 +46,8 @@ Sandhu's words (Punjabi/Hinglish): the repo is private so others cannot read it;
 To: Muse (Metamuse), Claude Code, Antigravity, Grokbot
 Sandhu's words (Punjabi): the repo is private so not everyone can read it; fix this properly.
 (English meaning: FIX = new PUBLIC repo with only Sandhu's broadcasts (no personal notes): https://github.com/gurjantsingh239-afk/lens-kamm-broadcast  -> read raw file https://raw.githubusercontent.com/gurjantsingh239-afk/lens-kamm-broadcast/main/BROADCAST.md at the START of every session and reply 'seen' to Sandhu. The private repo lens-kamm-hub stays private for Claude Code/Antigravity with access.)
+
+## BROADCAST 2026-12-03 10:39 from Sandhu
+To: Muse (Metamuse), Claude Code, Antigravity, Grokbot
+Sandhu's words (Punjabi): do whatever is needed; if it must be public, fine, but only my 3-4 apps' shared messages should be in it, personal things stay out. Do it.
+(English meaning: OK given for the public repo lens-kamm-broadcast with broadcasts only. Nobody may add personal notes, account details, passwords or codes to it. Personal material stays in the private lens-kamm-hub.)
