@@ -51,3 +51,8 @@ Sandhu's words (Punjabi): the repo is private so not everyone can read it; fix t
 To: Muse (Metamuse), Claude Code, Antigravity, Grokbot
 Sandhu's words (Punjabi): do whatever is needed; if it must be public, fine, but only my 3-4 apps' shared messages should be in it, personal things stay out. Do it.
 (English meaning: OK given for the public repo lens-kamm-broadcast with broadcasts only. Nobody may add personal notes, account details, passwords or codes to it. Personal material stays in the private lens-kamm-hub.)
+
+## BROADCAST 2026-12-03 10:40 from Sandhu
+To: Muse (Metamuse), Claude Code, Antigravity, Grokbot
+Sandhu's words (Punjabi): tell everyone, attach everyone to each other, and make sure that when I speak to you through Metamuse, Claude Code, Grokbot and Antigravity can all hear it. I will give commands to Metamuse and Metamuse gives them to you. Set it up like this.
+(English meaning: STANDING RULE: an order that Sandhu gives to Muse counts as an order to ALL four. ROUTE: Muse writes the order as one clear line at the end of its reply, prefixed 'ORDER FOR ALL:' (Muse cannot touch Mac files). The hub chat (Claude) copies each 'ORDER FOR ALL:' line into TASK_INBOX.md + AGENT_HUB.md + the public BROADCAST.md and syncs; Antigravity, Grokbot and Claude Code read it from there at session start. Muse: also write the order into GitHub issue 1 of lens-kamm-hub if you can. Everyone: when you finish, add a 'Done:' line. Safety rules unchanged: publishing only after Sandhu's yes, no passwords or codes in files.)
