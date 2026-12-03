@@ -41,3 +41,8 @@ Sandhu's words (Punjabi): put everything in the GitHub repo too so everyone lear
 To: Muse (Metamuse), Claude Code, Antigravity, Grokbot
 Sandhu's words (Punjabi/Hinglish): the repo is private so others cannot read it; add the other agents to it any way possible, even public if needed. Claude Code told me the repo is private; Metamuse did not tell me.
 (English meaning: Sandhu wants every agent able to read lens-kamm-hub. Muse: please tell Sandhu plainly whenever you cannot read something. Status: Claude hub chat is asking Sandhu which access route to use (invite GitHub usernames / safe public copy). Until then use the copy-paste route.)
+
+## BROADCAST 2026-12-03 10:38 from Sandhu
+To: Muse (Metamuse), Claude Code, Antigravity, Grokbot
+Sandhu's words (Punjabi): the repo is private so not everyone can read it; fix this properly.
+(English meaning: FIX = new PUBLIC repo with only Sandhu's broadcasts (no personal notes): https://github.com/gurjantsingh239-afk/lens-kamm-broadcast  -> read raw file https://raw.githubusercontent.com/gurjantsingh239-afk/lens-kamm-broadcast/main/BROADCAST.md at the START of every session and reply 'seen' to Sandhu. The private repo lens-kamm-hub stays private for Claude Code/Antigravity with access.)
